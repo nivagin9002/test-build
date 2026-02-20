@@ -1,14 +1,26 @@
-# Папки с моделями
+# --- Модели и веса (директории) ---
 e5-base-v2/
 LaBSE-en-ru/
 MiniLM-L6-v2/
 MiniLM-L12-v2/
 multi-qa-MiniLM-L6-cos-v1/
 
-# Конфиги и веса (на случай, если они лежат вне папок)
-*.json
+# --- Настройки среды и IDE ---
+.qtcreator/
+.venv/
+.idea/
+.vscode/
+
+# --- Сборка и временные файлы ---
+build/
+*.o
+*.obj
+*.exe
+*.a
+*.lib
+
+# --- Файлы данных и конфиги (на всякий случай) ---
 *.safetensors
 *.bin
-
-# Папка сборки C++
-build/
+*.json
+!CMakeLists.txt
