@@ -1,0 +1,14 @@
+# Папки с моделями
+e5-base-v2/
+LaBSE-en-ru/
+MiniLM-L6-v2/
+MiniLM-L12-v2/
+multi-qa-MiniLM-L6-cos-v1/
+
+# Конфиги и веса (на случай, если они лежат вне папок)
+*.json
+*.safetensors
+*.bin
+
+# Папка сборки C++
+build/
